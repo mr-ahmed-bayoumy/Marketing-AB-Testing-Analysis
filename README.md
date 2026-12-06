@@ -1,7 +1,7 @@
 # Marketing A/B Testing Analysis
 
-[![Python](https://img.shields.io/badge/Analytics-Python%203.13-3776AB?logo=python)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![Microsoft Excel](https://img.shields.io/badge/Data%20Analysis-Excel-217346?logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
+[![Python](https://img.shields.io/badge/Analytics-Python%203.13-1E3A5F?logo=python&logoColor=FFD43B)](https://www.python.org/)
 
 ## Project Overview
 
