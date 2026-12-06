@@ -1,5 +1,7 @@
 # Marketing A/B Testing Analysis
 
+[![Python](https://img.shields.io/badge/Analytics-Python%203.13-3776AB?logo=python)](https://www.python.org/)
+
 ## Project Overview
 
 This project evaluates the effectiveness of an advertising campaign by comparing conversion rates between two experimental groups: Ad and PSA.
