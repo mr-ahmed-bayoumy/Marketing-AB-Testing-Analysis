@@ -1,6 +1,7 @@
 # Marketing A/B Testing Analysis
 
 [![Python](https://img.shields.io/badge/Analytics-Python%203.13-3776AB?logo=python)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 ## Project Overview
 
