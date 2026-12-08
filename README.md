@@ -151,3 +151,8 @@ The interpretation also depends on appropriate experimental assignment, valid ob
 Completed as part of the Elevvo Pathways Data Analysis Internship.
 
 The project demonstrates the application of Python, statistical analysis, and business reasoning to evaluate marketing campaign performance.
+
+---
+## Author
+* **Ahmed Bayoumy** — Data Analyst | Power BI Developer
+* [LinkedIn Profile](https://www.linkedin.com/) | [GitHub Portfolio](https://github.com/)
