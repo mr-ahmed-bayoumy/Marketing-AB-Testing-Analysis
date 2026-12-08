@@ -155,4 +155,5 @@ The project demonstrates the application of Python, statistical analysis, and bu
 ---
 ## Author
 * **Ahmed Bayoumy** — Data Analyst | Power BI Developer
-* [LinkedIn Profile](https://www.linkedin.com/) | [GitHub Portfolio](https://github.com/)
+* [LinkedIn Profile](https://www.linkedin.com/in/ahmed-mahmoud-bayoumy) | [GitHub Portfolio](https://github.com/mr-ahmed-bayoumy)
+
