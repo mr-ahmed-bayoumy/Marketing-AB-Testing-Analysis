@@ -32,7 +32,6 @@ The key business question is:
 * Python
 * Pandas
 * NumPy
-* SciPy
 * Matplotlib
 * Jupyter Notebook
 * Statistical Hypothesis Testing
